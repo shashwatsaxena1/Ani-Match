@@ -1,4 +1,4 @@
-# AniMatch Production Foundation - Phase 1
+# AniMatch Production Foundation - V.1.01.1
 
 AniMatch is an anime and manga platform with licensed streaming/reading, anime discovery, AI recommendations, user accounts, community rooms, admin controls, and Creator Studio for original creator work. This version starts the shift from demo MVP to production foundation by hardening authentication, sessions, roles, rate limits, security headers, and admin audit logs.
 
