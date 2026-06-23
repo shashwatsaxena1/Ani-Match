@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "admin-default",
+      "email": "admin@animatch.local",
+      "username": "AniMatch Admin",
+      "password": {
+        "salt": "j-wZmmEBeXQ4nI3A88nJlg",
+        "hash": "Jw6LHhQIdcUr6XzYPOnmbAHJmUB9n82JefzEvBFLOh2XiYY0aalutr-82PP4lBpMkAn4Y3xu37KeJnlYDHTiEQ",
+        "algorithm": "pbkdf2-sha512"
+      },
+      "verified": true,
+      "role": "admin",
+      "favoriteGenres": [
+        "Action",
+        "Fantasy",
+        "Mystery"
+      ],
+      "favoriteAnime": [
+        "Death Note",
+        "Jujutsu Kaisen"
+      ],
+      "favoriteManga": [
+        "One Piece"
+      ],
+      "createdAt": "2026-06-23T06:04:32.314Z",
+      "updatedAt": "2026-06-23T06:04:32.314Z"
+    }
+  ]
+}
